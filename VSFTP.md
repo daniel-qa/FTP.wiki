@@ -25,7 +25,7 @@ allow_writeable_chroot=YES     # 3.0 版後，allow_writeable_chroot 設為 true
 # useradd -g ies_tw -s /bin/bash ies_tw
 3.設定密碼
 # passwd ies_tw
-密碼設ies0605
+改密碼
 3.修改FTP 目錄
 # nano /etc/passwd
 ies:x:1001:1001::/nasmnt/cms/ies:/bin/bash
