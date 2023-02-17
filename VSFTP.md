@@ -28,6 +28,6 @@ allow_writeable_chroot=YES     # 3.0 版後，allow_writeable_chroot 設為 true
 密碼設ies0605
 3.修改FTP 目錄
 # nano /etc/passwd
-ies_tw:x:1001:1001::/nasmnt/cms/ies:/bin/bash
+ies:x:1001:1001::/nasmnt/cms/ies:/bin/bash
 
 ```
