@@ -20,11 +20,11 @@ allow_writeable_chroot=YES     # 3.0 版後，allow_writeable_chroot 設為 true
 
 ```
 1.新增群組
-# groupadd ies_tw
+# groupadd ies
 2.新增帳號
-# useradd -g ies_tw -s /bin/bash ies_tw
+# useradd -g ies -s /bin/bash ies
 3.設定密碼
-# passwd ies_tw
+# passwd ies
 改密碼
 3.修改FTP 目錄
 # nano /etc/passwd
