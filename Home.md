@@ -30,6 +30,13 @@ pasv_max_port=31000
   
   **passive** 指令，可打開/關閉 passive mode
 
+* Client/ Server 的互動
+```
+一個主動，另一個就要被動
+
+伺服器為 passive mode時，ftp client 就要設為主動，才能正常上傳檔案
+```
+
 ## [VSFTP](https://github.com/daniel-qa/FTP/wiki/VSFTP)
 
 
