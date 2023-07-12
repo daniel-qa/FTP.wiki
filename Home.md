@@ -24,6 +24,7 @@ pasv_min_port=30000
 pasv_max_port=31000
 ```
 
+passive 指令，可打開/關閉 passive mode
 
 ## [VSFTP](https://github.com/daniel-qa/FTP/wiki/VSFTP)
 
