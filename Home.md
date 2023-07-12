@@ -26,8 +26,9 @@ pasv_max_port=31000
 [FTP 主動模式與被動模式](https://matis.pixnet.net/blog/post/22918494)
 
 
-
-passive 指令，可打開/關閉 passive mode
+* 打開/關閉 passive mode
+  
+  **passive** 指令，可打開/關閉 passive mode
 
 ## [VSFTP](https://github.com/daniel-qa/FTP/wiki/VSFTP)
 
