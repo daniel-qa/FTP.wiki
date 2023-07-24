@@ -1,3 +1,15 @@
+* 被动模式
+```
+#使用被动模式
+pasv_enable=YES
+#指定被动端口设置
+pasv_min_port=4000
+pasv_max_port=4005
+#指定被动模式使用的IP
+pasv_address=x.x.x.x
+pasv_promiscuous=YES
+```
+
 
 ### 主動與被動模式 (POST 與 PASV )
 
