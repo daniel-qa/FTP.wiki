@@ -9,6 +9,16 @@ pasv_max_port=4005
 pasv_address=x.x.x.x
 pasv_promiscuous=YES
 ```
+ex:
+```
+pasv_enable=YES
+
+pasv_min_port=1024
+pasv_max_port=1064
+pasv_address=47.52.17.240
+
+pasv_promiscuous=YES
+```
 
 
 ### 主動與被動模式 (POST 與 PASV )
